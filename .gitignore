@@ -1,0 +1,12 @@
+# 编译产物
+/ghfast
+/dist/
+
+# 测试
+*.test
+*.out
+
+# 编辑器/系统
+.DS_Store
+.idea/
+.vscode/
