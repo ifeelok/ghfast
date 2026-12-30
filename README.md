@@ -49,7 +49,7 @@ git help --config | grep http.curloptResolve
 编译并放到 PATH：
 
 ```bash
-git clone <本仓库地址> ghfast && cd ghfast
+git clone https://github.com/ifeelok/ghfast.git && cd ghfast
 go build -o ghfast .
 mkdir -p ~/bin && cp ghfast ~/bin/     # ~/bin 需在 PATH 中
 ```
